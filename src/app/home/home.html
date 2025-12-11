@@ -1,84 +1,41 @@
-<!-- Portfolio Home Page -->
+<!-- Hero Section -->
 <section class="hero">
   <div class="container hero-container">
     <div class="hero-left">
-<img src="img/logo.jpg" alt="Logo" class="hero-photo">
+      <img src="img/logo.jpg" alt="Mahek Bhavsar Logo" class="hero-photo">
     </div>
     <div class="hero-right">
       <h1>Hi, I’m <span>MAHEK BHAVSAR</span></h1>
       <p>Professional UI/UX Designer & Web Developer</p>
       <div class="hero-cta">
-        <a href="#portfolio" class="btn-primary">View Portfolio</a>
-      <a routerLink ="/contact"class="btn-primary">Contact</a>
-       
+        <a routerLink="profile" class="btn-primary">View Portfolio</a>
+        <a routerLink="faq" class="btn-primary">FAQ</a>
+        <a routerLink="/contact" class="btn-primary">Contact</a>
       </div>
     </div>
   </div>
 </section>
 
-
-<!-- Portfolio Section -->
-<section class="portfolio" id="portfolio">
-  <div class="container">
-    <h2>My Work</h2>
-
-    <div class="portfolio-grid">
-      <div class="portfolio-card">
-        <img src="img/project1.jpg" alt="Project 1">
-        <h3>Project 1</h3>
-      </div>
-
-      <div class="portfolio-card">
-        <img src="img/project2.jpg" alt="Project 2">
-        <h3>Project 2</h3>
-      </div>
-
-      <div class="portfolio-card">
-        <img src="img/project3.jpg" alt="Project 3">
-        <h3>Project 3</h3>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- Routed Content -->
+<router-outlet></router-outlet>
 
 <!-- Testimonials Section -->
 <section class="testimonials">
   <div class="container">
     <h2>What Clients Say</h2>
     <div class="testimonials-grid">
-      <div class="testimonial-card">
+      <article class="testimonial-card">
         <p>"Amazing work! My website looks fantastic."</p>
         <h4>- YASVI BHAVSAR</h4>
-      </div>
-      <div class="testimonial-card">
+      </article>
+      <article class="testimonial-card">
         <p>"Professional, creative, and easy to work with."</p>
         <h4>- POOJA BHAVSAR</h4>
-      </div>
-      <div class="testimonial-card">
+      </article>
+      <article class="testimonial-card">
         <p>"Highly recommend for UI/UX and web design projects."</p>
         <h4>- PRISHA BHAVSAR</h4>
-      </div>
+      </article>
     </div>
-  </div>
-</section>
-<section class="faq">
-  <div class="container">
-    <h2>FAQs</h2>
-
-    <div class="faq-item">
-      <h4 class="faq-question">How long does a project take?</h4>
-      <p class="faq-answer">Most projects take between 1–3 weeks depending on complexity.</p>
-    </div>
-
-    <div class="faq-item">
-      <h4 class="faq-question">What is the pricing model?</h4>
-      <p class="faq-answer">We offer fixed pricing and hourly rates depending on your project needs.</p>
-    </div>
-
-    <div class="faq-item">
-      <h4 class="faq-question">Do you provide support after delivery?</h4>
-      <p class="faq-answer">Yes! We offer 30 days of free support after the project is completed.</p>
-    </div>
-
   </div>
 </section>

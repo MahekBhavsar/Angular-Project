@@ -1,0 +1,80 @@
+/* ===========================
+   Portfolio Section
+   =========================== */
+
+.portfolio {
+  padding: 80px 20px;
+  background: #f8fafc;
+  text-align: center;
+}
+
+.portfolio-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.portfolio-subtitle {
+  color: #64748b;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+/* ===========================
+   Grid Layout
+   =========================== */
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+/* ===========================
+   Portfolio Card
+   =========================== */
+
+.portfolio-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid #e2e8f0;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.10);
+}
+
+/* ===========================
+   Portfolio Images
+   =========================== */
+
+.portfolio-card img {
+  width: 100%;
+  height: 200px;
+  border-radius: 14px;
+  object-fit: contain;   /* <- Show full image */
+  background: #f1f5f9;   /* Light gray background */
+  padding: 10px;
+  transition: 0.4s ease;
+}
+
+.portfolio-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ===========================
+   Card Title
+   =========================== */
+
+.portfolio-card h3 {
+  margin-top: 14px;
+  font-size: 1.15rem;
+  color: #1e293b;
+  font-weight: 600;
+}
