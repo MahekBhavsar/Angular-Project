@@ -1,31 +1,43 @@
-.header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 15px 40px;
-  background: linear-gradient(135deg, #020a30, #4facfe);
-  color: white;
-  font-family: 'Poppins', sans-serif;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+/* Gradient Navbar */
+.custom-navbar {
+  background: linear-gradient(90deg, #0d47a1, #1976d2, #42a5f5) !important;
+  padding: 12px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
-.logo {
-  font-size: 26px;
+/* Logo Styling */
+.custom-navbar .navbar-brand {
+  font-size: 1.7rem;
   font-weight: 700;
   letter-spacing: 1px;
+  color: #ffffff !important;
 }
 
-.nav a {
-  margin-left: 25px;
-  color: white;
-  text-decoration: none;
-  font-weight: 500;
-  padding: 8px 14px;
-  border-radius: 8px;
-  transition: all 0.3s ease;
+/* Menu Links */
+.custom-navbar .nav-link {
+  color: #ffffff !important;
+  font-size: 1.1rem;
+  margin-left: 15px;
+  transition: 0.3s ease;
 }
 
-.nav a:hover {
-  background: rgba(255, 255, 255, 0.2);
-  text-decoration: none;
+/* Hover effect */
+.custom-navbar .nav-link:hover {
+  color: #e3f2fd !important;
+  transform: translateY(-2px);
+}
+
+/* Active link (optional) */
+.custom-navbar .nav-link.active {
+  font-weight: 600;
+  border-bottom: 2px solid #fff;
+}
+
+/* Mobile dropdown background */
+@media (max-width: 992px) {
+  #navbarNav {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    border-radius: 8px;
+  }
 }

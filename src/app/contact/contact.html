@@ -1,18 +1,32 @@
-
-<!-- Contact / CTA Section -->
 <!-- Contact Section -->
 <section class="contact-form" id="contact">
   <div class="container">
+
     <h2>Contact Me</h2>
     <p>Send me a message and I’ll get back to you.</p>
 
+    <marquee style="color: red; font-weight:bolder;">
+      {{ Msg }}
+    </marquee>
+
+    <img [src]="imgurl" width="100px" height="100px" style="margin-bottom: 10px; border-radius: 50px;">
+
     <form class="form-box">
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <textarea rows="5" placeholder="Your Message" required></textarea>
+
+      <input type="text" placeholder="Your Name" [(ngModel)]="username" name="username" required>
+
+      <input type="email" placeholder="Your Email" [(ngModel)]="useremail" name="useremail" required>
+
+      <textarea rows="5" placeholder="Your Message" [(ngModel)]="usermessage" name="usermessage" required></textarea>
+      <p style="color: red; font-weight:bolder;">{{ NAME()}} </p>
       <button type="submit" class="btn-primary">Send Message</button>
+
+      <p>Name: {{ username }}</p>
+      <p>Email: {{ useremail }}</p>
+      <p>Message: {{ usermessage }}</p>
+
+
     </form>
+
   </div>
 </section>
-
-
